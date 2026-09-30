@@ -2,7 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "FLUX: A pipeline for MEG analysis",
-  "description": "This dataset contains MEG data collected as part of the FLUX pipeline project, a standardized analysis and preprocessing pipeline for magnetoencephalography (MEG) research. The dataset was reorganized into BIDS format from an original OpenNeuro dataset to support reproducible MEG analysis workflows across multiple research sites.",
+  "description": "This dataset contains MEG recordings accompanying the FLUX pipeline, a workflow for analysing magnetoencephalography data. It provides example data organised in the BIDS format so that users can follow and reproduce the pipeline's processing and analysis steps.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -29,22 +29,18 @@
       "term": "MEG"
     },
     {
-      "term": "magnetoencephalography"
+      "term": "Magnetoencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
+    },
+    {
+      "term": "analysis pipeline"
     },
     {
       "term": "BIDS"
     },
     {
-      "term": "neuroimaging pipeline"
-    },
-    {
-      "term": "data analysis"
-    },
-    {
-      "term": "multi-site replication"
-    },
-    {
-      "term": "anatomical MRI"
+      "term": "FLUX"
     }
   ],
   "related_identifiers": [
@@ -95,7 +91,7 @@
     "meg"
   ],
   "sizes": [
-    "16.1 GB (336 files)"
+    "14.97 GB (336 files)"
   ],
   "formats": [
     ".H",
